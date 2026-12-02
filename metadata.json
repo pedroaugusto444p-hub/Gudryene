@@ -1,0 +1,6 @@
+{
+  "name": "Uma surpresa para você",
+  "description": "Todo presente pode carregar um significado. Descubra o significado do seu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
